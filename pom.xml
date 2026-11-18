@@ -16,7 +16,6 @@
         <kotlin.version>2.4.21</kotlin.version>
         <kotlin.code.style>official</kotlin.code.style>
         <kotlin-coroutines.version>1.11.0</kotlin-coroutines.version>
-        <jakarta-xml-bind-api.version>4.0.5</jakarta-xml-bind-api.version>
         <commons-text.version>1.15.0</commons-text.version>
         <gson.version>2.15.0</gson.version>
         <math3.version>3.6.1</math3.version>
@@ -42,11 +41,6 @@
             <artifactId>kotlin-test-junit</artifactId>
             <version>${kotlin.version}</version>
             <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>jakarta.xml.bind</groupId>
-            <artifactId>jakarta.xml.bind-api</artifactId>
-            <version>${jakarta-xml-bind-api.version}</version>
         </dependency>
         <dependency>
             <groupId>org.apache.commons</groupId>
