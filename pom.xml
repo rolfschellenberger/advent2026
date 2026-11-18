@@ -23,7 +23,7 @@
         <junit.version>4.13.2</junit.version>
         <maven-compiler-plugin.version>3.16.0</maven-compiler-plugin.version>
         <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
-        <maven-compiler.release>21</maven-compiler.release>
+        <maven-compiler.release>25</maven-compiler.release>
     </properties>
 
     <dependencies>
