@@ -36,11 +36,9 @@ class Solve : Day() {
     }
 
     private fun uniqueChars(barcode: String, start: Int, mod: Int): Set<Char> {
-        val uniqueChars = mutableSetOf<Char>()
-        for (i in start until barcode.length step mod) {
-            uniqueChars.add(barcode[i])
-        }
-        return uniqueChars
+        return (start until barcode.length step mod).map {
+            barcode[it]
+        }.toSet()
     }
 
     override fun solve2(lines: List<String>) {
