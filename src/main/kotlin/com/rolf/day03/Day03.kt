@@ -10,7 +10,7 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
         val matrix = MatrixString.build(splitLines(lines))
         val corners = matrix.find("#").toSet()
         println(corners.sumOf { point ->
@@ -39,7 +39,7 @@ class Solve : Day() {
         return sum
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
         val matrix = MatrixString.build(splitLines(lines))
         val corners = matrix.find("#").toSet()
         println(corners.sumOf { point ->

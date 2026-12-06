@@ -7,7 +7,7 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
         val buttons = lines[0].split(' ')
 
         val values = mutableSetOf(0)
@@ -65,7 +65,7 @@ class Solve : Day() {
         return result
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
         val buttons = lines[0].split(' ')
 
         // The idea this time is to keep pressing buttons until we found all outputs (with a max length of 4)

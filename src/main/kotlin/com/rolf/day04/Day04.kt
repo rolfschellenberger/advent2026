@@ -7,7 +7,7 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
         println(
             lines.sumOf { barcode ->
                 shortestPattern(barcode)
@@ -41,7 +41,7 @@ class Solve : Day() {
         }.toSet()
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
         val barcode = lines.joinToString("")
         println(
             shortestPattern(barcode)

@@ -8,7 +8,7 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
         val program = splitLine(lines.first())
         println(totalDistance(program))
     }
@@ -31,7 +31,7 @@ class Solve : Day() {
         return end - start
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
         val program = splitLine(lines.first())
 
         // Sort the program in the longest steps: rvbgyo

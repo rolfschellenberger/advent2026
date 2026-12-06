@@ -7,9 +7,9 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
     }
 }

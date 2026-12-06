@@ -7,7 +7,7 @@ fun main() {
 }
 
 class Solve : Day() {
-    override fun solve1(lines: List<String>) {
+    override fun solve1(lines: List<String>, test: Boolean) {
         val numbers = lines.map { it.toInt() }
         val counts = numbers.groupingBy { it }.eachCount()
         val sorted = counts.entries.sortedBy { it.value }
@@ -16,7 +16,7 @@ class Solve : Day() {
         println(multiply)
     }
 
-    override fun solve2(lines: List<String>) {
+    override fun solve2(lines: List<String>, test: Boolean) {
         val numbers = lines.map { it.toInt() }
         val counts = numbers.groupingBy { it }.eachCount()
         val sorted = counts.entries.sortedBy { it.value }
