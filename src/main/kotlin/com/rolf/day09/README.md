@@ -127,8 +127,6 @@ Deduce the shapes of as many damaged traces as you can on the soft serve machine
 
 Your puzzle answer was `7954081123`.
 
-The first half of this puzzle is complete! It provides one gold star: *
-
 \-\-\- Part Two ---
 -------------------
 
@@ -173,3 +171,7 @@ The larger example mainboard from above can be repaired like this:
 This larger mainboard would take `_2663193_` microseconds to print.
 
 Figure out how to fully repair every damaged trace in the soft serve machine's mainboard. _How many microseconds would it take to print?_
+
+Your puzzle answer was `8755180881`.
+
+Both parts of this puzzle are complete! They provide two gold stars: **
