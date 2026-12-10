@@ -65,8 +65,6 @@ For each region, determine the minimum number of instructions required to move e
 
 Your puzzle answer was `63951003648`.
 
-The first half of this puzzle is complete! It provides one gold star: *
-
 \-\-\- Part Two ---
 -------------------
 
@@ -284,3 +282,7 @@ In the second region of the example, the fewest instructions required to place a
 In the third region of the example, the fewest instructions required to place all three robots in shelters is `_34_`; one way to do this is by broadcasting the instruction sequence `RRRLDLLDDDDRRDDRRRRUULLLUURRRRDDDD`.
 
 Using broadcast mode, for each region, determine the minimum number of instructions required to move every robot in that region into its own shelter. _What do you get if you multiply these values together?_
+
+Your puzzle answer was `1214024760`.
+
+Both parts of this puzzle are complete! They provide two gold stars: **

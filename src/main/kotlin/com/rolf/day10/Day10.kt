@@ -16,8 +16,6 @@ class Solve : Day() {
         for (maze in mazes) {
             var sum = 0L
             val grid = MatrixString.build(splitLines(maze))
-//            println(grid)
-//            println()
 
             val robots = grid.find("@")
             val shelters = grid.find("S")
@@ -26,17 +24,18 @@ class Solve : Day() {
                 for (shelter in shelters) {
                     val path = grid.findPath(robot, shelter, crystals, diagonal = false)
                     if (path.size > 1) {
-//                        println(path.size - 1)
                         sum += path.size - 1
                     }
                 }
             }
-//            println("sum: $sum")
             distances.add(sum)
         }
         println(distances.reduce { acc, n -> acc * n })
     }
 
     override fun solve2(lines: List<String>, test: Boolean) {
+        val regions = groupLines(lines, "").map { MatrixString.build(splitLines(it)) }
+        val fewestInstructions = regions.map { BroadcastSearch(it).fewestInstructions().toLong() }
+        println(fewestInstructions.reduce { acc, n -> acc * n })
     }
 }
