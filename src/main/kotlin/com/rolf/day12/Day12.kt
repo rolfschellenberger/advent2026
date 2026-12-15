@@ -9,10 +9,9 @@ fun main() {
 
 class Solve : Day() {
     override fun solve1(lines: List<String>, test: Boolean) {
-        val rooms = parseRooms(lines)
-//        rooms.forEach { println(it) }
-
-        println(rooms["T"])
+        val workshop = Workshop(parseRooms(lines))
+        val steps = workshop.fewestSteps(EXPANSIONS)
+        println("Fewest steps after $EXPANSIONS expansions: $steps")
     }
 
     private fun parseRooms(lines: List<String>): Map<String, Room> {
@@ -23,5 +22,9 @@ class Solve : Day() {
     }
 
     override fun solve2(lines: List<String>, test: Boolean) {
+    }
+
+    companion object {
+        const val EXPANSIONS = 8
     }
 }

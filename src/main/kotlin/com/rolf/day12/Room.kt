@@ -11,10 +11,6 @@ data class Room(
     val shape: List<String>,
     val distances: Map<Pair<Direction, Direction>, Long>,
 ) {
-    fun possibleMoves(): Set<Pair<Direction, Direction>> {
-        return distances.keys
-    }
-
     fun distance(from: Direction, to: Direction): Long {
         return distances[from to to] ?: -1
     }
@@ -52,9 +48,10 @@ data class Room(
             for ((aPoint, aDirection) in edges) {
                 for ((bPoint, bDirection) in edges) {
                     if (aPoint != bPoint) {
-                        val distance = grid.findPath(aPoint, bPoint, notAllowed).size
-                        if (distance > 1) {
-                            moves[aDirection to bDirection] = distance.toLong()
+                        val path = grid.findPath(aPoint, bPoint, notAllowed)
+                        if (path.isNotEmpty()) {
+                            // A path lists every cell it visits, including the start. Steps = cells - 1.
+                            moves[aDirection to bDirection] = (path.size - 1).toLong()
                         }
                     }
                 }
